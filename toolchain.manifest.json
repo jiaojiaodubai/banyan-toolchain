@@ -1,0 +1,27 @@
+{
+  "toolchainRevision": "af40fc27b6a955f1905cb7eedc91bea36a874f4a",
+  "contractRevision": "a2c3979f319cbd1e1f584010b33d8c18a701c82549d097fd23eebc23124e1ff8",
+  "schemaRevision": "zotero-45+csl-0ee62cac6648+cslm-e507b2fb131c",
+  "supportedNode": "^22.18.0 || >=24",
+  "supportedEslint": ">=9 <11",
+  "packages": {
+    "@banyan/core": "0.1.0",
+    "@banyan/style-contract": "0.1.0",
+    "eslint-plugin-banyan-style": "0.1.0",
+    "@banyan/style-test-kit": "0.1.0"
+  },
+  "artifacts": {
+    "contractArtifact": "banyan-style-contract-0.1.0.tgz",
+    "coreArtifact": "banyan-core-0.1.0.tgz",
+    "lintArtifact": "eslint-plugin-banyan-style-0.1.0.tgz",
+    "testKitArtifact": "banyan-style-test-kit-0.1.0.tgz",
+    "lintBundle": "eslint-plugin-banyan-style.mjs",
+    "lintMetadata": "eslint-plugin-banyan-style.build.json",
+    "contractArtifactSha256": "978a52ccb6fb0739e866a8d7397bff1c3ea1a693feafe155867a4d930f3fd34c",
+    "coreArtifactSha256": "3d0aef498a8fe2614628b8b0e6e2da7296b023ff1b8c7f11f33a67a257ea9d12",
+    "lintArtifactSha256": "3423f4c49b980f497305483c7644ee45efe5746bf7a838c58861fff4ad494365",
+    "testKitArtifactSha256": "7560aa834f62e8ed93e5f0bfade5b381e94c923decb903a5867cec37b3205b42",
+    "lintBundleSha256": "18991b1409d0e984ea0a7cbf1457606674ddbb1b9182e48562e7baff4eed8fe5",
+    "lintMetadataSha256": "a7e7536a21d09a000fc173d0703ac7f771b1f046518765e71466d6cb738de34d"
+  }
+}

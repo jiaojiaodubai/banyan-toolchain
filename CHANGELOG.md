@@ -27,7 +27,7 @@ removing one is a breaking change even while the packages are private, because
 fixtures, locks and stored reports keep the string. Severity and English prose
 are not part of that contract; the identifier is.
 
-## Unreleased — 2026-12-06
+## af40fc2 — 2026-12-06
 
 `page: 0` is no longer an endnote-only marker. It is the general **no-page
 sentinel**: the host has no page semantics or cannot read the page. Endnotes
